@@ -1,0 +1,18 @@
+[Webcam] 
+   ⬇ 
+[Frame Capture (OpenCV)] 
+   ⬇ 
+[Color Conversion (BGR -> RGB)] 
+   ⬇ 
+[AI Inference (MediaPipe Holistic)] 
+   ⬇ 
+[Feature Extraction (Ear, Shoulder, Eyes)] 
+   ⬇ 
+[Math Engine (Calculations)] 
+   ➡ Path A: Calculate Neck Angle (Biomechanics)
+   ➡ Path B: Calculate Eye Distance (Optics)
+   ➡ Path C: Detect Blinks (Medical)
+   ⬇ 
+[Scoring Algorithm]
+   ⬇ 
+[UI Update (Streamlit Dashboard & Graphs)]
